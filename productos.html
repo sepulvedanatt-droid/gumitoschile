@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumitoschile Tienda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+  <header>
+    <div class="logos-container">
+      <div class="logo-header">
+        <img src="img/tienda.png" alt="Logo Gumitoschile" class="logo-grande" />
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-banner">
+  <a href="index.html" class="nav-link">Inicio</a>
+  <a href="productos.html" class="nav-link">Productos</a>
+  <a href="blog.html" class="nav-link">Nuestro Blog</a>
+  <a href="contacto.html" class="nav-link">Contacto</a>
+  <button id="cart-toggle" class="cart-btn">🛒</button>
+</nav>
+<body>
+  <!-- CARRITO DERECHA -->
+    <aside id="carrito">
+      <h2>🛒 Carrito</h2>
+      <!-- Área del carrito -->
+      <div>Carrito: <span id="cart-count">0</span> items</div>
+      <ul id="carrito-items"></ul>
+      <div id="cart-footer">
+        <span id="total">Total: $0</span>
+        <div id="paypal-button-container"></div>
+        <button id="btnTransferencia" class="btn-naranja">Mostrar datos de transferencia</button>
+        <div class="modal-transferencia">
+    <div class="modal-content">
+      
+      <h3>Datos para Transferencia</h3>
+      <p><b>Banco:</b> Banco Estado</p>
+      <p><b>Cuenta corriente:</b> 20204624</p>
+      <p><b>RUT:</b> 20.204.624-k</p>
+      <p><b>Correo:</b> sepulvedanatt@gmail.com</p>
+      <h5>No olvides que necesitamos tu información <br />
+        para el envío, puedes adjuntarlos en ese <br /> 
+        mismo correo junto a tu captura de transferencia.
+      </h5>
+      <h4><b>Nombre, teléfono, dirección, ciudad y correo</b></h4>
+    </div>
+  </div>
+</div>
+      </div>
+    </aside>
+  </div>
+<div class="h12">Personajes:</div>
+  <!-- CARRUSEL DE PRODUCTOS -->
+  <div class="carousel-container">
+    <button class="carousel-btn left">⬅</button>
+
+    <div class="carousel">
+      <!-- Producto 1 -->
+      <div class="producto" data-id="harry-potter">
+        <div class="imagen-container">
+          <img src="img/Harry.png" alt="Harry Potter Amigurumi" />
+          <div class="descripcion">
+            Harry Potter viene con Hedwig su adorada lechuza, un regalo de Hagrid.
+          </div>
+        </div>
+        <h2>Harry Potter</h2>
+        <p>$26000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="producto" data-id="shrek">
+        <div class="imagen-container">
+          <img src="img/Shrek.png" alt="Shrek Amigurumi" />
+          <div class="descripcion">
+            Shrek es un ogro aterrador, pone carteles de aviso para que no se acerquen a su pantano.
+          </div>
+        </div>
+        <h2>Shrek</h2>
+        <p>$100</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 7 -->
+      <div class="producto" data-id="kiki-jiji">
+        <div class="imagen-container">
+          <img src="img/Kikijiji.png" alt="Kiki & Jiji Amigurumi" />
+          <div class="descripcion">
+            Kiki & Jiji siempre salen a hacer repartos, incluso si está lloviendo ¡Qué adorables!
+          </div>
+        </div>
+        <h2>Kiki & Jiji</h2>
+        <p>$57000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 8 -->
+      <div class="producto" data-id="unicornio-doll">
+        <div class="imagen-container">
+          <img src="img/unicorn.png" alt="Muñeca Unicornio" />
+          <div class="descripcion">
+            Esta muñequita adora su peluche de unicornio, es más, ella es otro unicornio precioso.
+          </div>
+        </div>
+        <h2>Unicornio Doll</h2>
+        <p>$36000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 9 -->
+      <div class="producto" data-id="coraline-jones">
+        <div class="imagen-container">
+          <img src="img/Coraline.png" alt="Coraline Amigurumi" />
+          <div class="descripcion">
+            ¿Tú crees que Coraline logró salir del otro mundo gracias a la ayuda del gato y el otro Wybie? yo creo que sí.
+          </div>
+        </div>
+        <h2>Coraline Jones</h2>
+        <p>$28000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 10 -->
+      <div class="producto" data-id="sabrina-spellman">
+        <div class="imagen-container">
+          <img src="img/Sabrina.png" alt="Sabrina Amigurumi" />
+          <div class="descripcion">
+            Sabrina una bruja adolescente, también tiene un gato que habla 😂
+          </div>
+        </div>
+        <h2>Sabrina Spellman</h2>
+        <p>$21000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+    </div>
+    <button class="carousel-btn right">➡</button>
+  </div>
+
+  
+<div class="h12">Flores y arreglos:</div>
+
+  <!-- CARRUSEL DE PRODUCTOS -->
+  <div class="carousel-container">
+    <button class="carousel-btn left">⬅</button>
+
+    <div class="carousel">
+     
+      <!-- Producto 3 -->
+      <div class="producto" data-id="abejita-linda">
+        <div class="imagen-container">
+          <img src="img/abejas.png" alt="Abejita amigurumi" />
+          <div class="descripcion">
+            Agrega una linda abejita, le encantará acompañar a varias flores
+          </div>
+        </div>
+        <h2>Abejita linda</h2>
+        <p>$116000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="producto" data-id="tulipanes">
+        <div class="imagen-container">
+          <img src="img/tulipan.png" alt="3 Tulipanes" />
+          <div class="descripcion">
+            Las flores más populares del momento son los tulipanes, ¡elige el color que quieras!
+          </div>
+        </div>
+        <h2>Tulipanes</h2>
+        <p>$10000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="producto" data-id="zorro-naranja">
+        <div class="imagen-container">
+          <img src="img/zorro.jpg" alt="Zorro Naranja" />
+          <div class="descripcion">
+            Oye y el principito ¿dónde está?
+          </div>
+        </div>
+        <h2>Zorro Naranja</h2>
+        <p>$15000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+      <!-- Producto 6 -->
+      <div class="producto" data-id="bello-patito">
+        <div class="imagen-container">
+          <img src="img/patocuak.png" alt="Amigurumi Pato" />
+          <div class="descripcion">
+            Tanto si deseas amarillo, blanco o silvestre. O llévalos todos
+          </div>
+        </div>
+        <h2>Bello patito</h2>
+        <p>$6000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+
+
+      <!-- Producto 11 -->
+      <div class="producto" data-id="girasoles">
+        <div class="imagen-container">
+          <img src="img/girasol.png" alt="Ramo Personalizado" />
+          <div class="descripcion">
+            ¿Sabías que el girasol apunta a donde llegue el rayo del sol?
+          </div>
+        </div>
+        <h2>Girasoles</h2>
+        <p>$10000</p>
+        <button class="agregar-btn">Agregar al carrito</button>
+      </div>
+    </div>
+    <button class="carousel-btn right">➡</button>
+  </div>
+
+<script src="https://www.paypal.com/sdk/js?client-id=AckoowQMdBwjioGqRqWOOwE-FCOrbSv5Pj520qAIY6Ku3KXQfxyw5k23WqyPs45bXYarwmvi4er8a_C7&currency=USD"></script>
+ <script src="script.js"></script>
+ </body>
+
+
+
+  MANTENCION
