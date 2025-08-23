@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumitoschile Tienda</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+  <header>
+    <div class="logos-container">
+      <div class="logo-header">
+        <img src="img/tienda.png" alt="Logo Gumitoschile" class="logo-grande" />
+      </div>
+    </div>
+  </header>
+
+  </section>
+
+<nav class="nav-banner">
+   <div class="busqueda">
+    <i class="fa fa-search" id="icono-busqueda"></i>
+    <input type="text" id="input-busqueda" placeholder="Buscar producto..." />
+  </div>
+  <a href="index.html" class="nav-link">Inicio</a>
+  <a href="productos.html" class="nav-link">Productos</a>
+  <a href="blog.html" class="nav-link">Nuestro Blog</a>
+  <a href="contacto.html" class="nav-link">Contacto</a>
+    <button id="cart-toggle" class="cart-btn">🛒</button>
+</nav>
+<body>
+  <div class="contenedor-principal">
+    <!-- CONTENIDO IZQUIERDA -->
+<div class="bienvenida">
+  <div class="logo-bienvenida">
+    <img src="img/tini2.png" alt="Logo">
+  </div>
+  <div class="bienvenida-texto">
+    Hola! Me llamo Natt, te doy la bienvenida a mi web 💕<br />
+    conocida como "La tiendita de amigurumis de <br />
+    la Tini" ¡Sí! la chiquilla de la imagen y es <br />
+    porque la calidad pasa por ella, si lo aprueba <br />
+    significa: el producto es <b>WENO, OKUEI?</b> <br />
+    (dueña de un Harry, Shrek y otros gumitos)
+  </div>
+
+  <div class="bienvenida-publicidad">
+    <a href="https://wa.me/56934070438" target="_blank"><img src="img/gallery1.png" alt="Publicidad 1"></a>
+    <a href="blog.html" target="_blank"><img src="img/gallery2.png" alt="Publicidad 2"></a>
+    <a href="https://www.instagram.com/gumitoschile" target="_blank"><img src="img/Gallery3.png" alt="Publicidad 3"></a>
+    <a href="https://www.instagram.com/gumitoschile" target="_blank"><img src="img/gallery4.png" alt="Publicidad 4"></a>
+  </div>
+</div>
+
+
+    <!-- CARRITO DERECHA -->
+    <aside id="carrito">
+      <h2>🛒 Carrito</h2>
+      <!-- Área del carrito -->
+      <div>Carrito: <span id="cart-count">0</span> items</div>
+      <ul id="carrito-items"></ul>
+      <div id="cart-footer">
+        <span id="total">Total: $0</span>
+        <div id="paypal-button-container"></div>
+        <button id="btnTransferencia" class="btn-naranja">Mostrar datos de transferencia</button>
+        <div class="modal-transferencia">
+    <div class="modal-content">
+      
+      <h3>Datos para Transferencia</h3>
+      <p><b>Banco:</b> Banco Estado</p>
+      <p><b>Cuenta corriente:</b> 20204624</p>
+      <p><b>RUT:</b> 20.204.624-k</p>
+      <p><b>Correo:</b> sepulvedanatt@gmail.com</p>
+      <h5>No olvides que necesitamos tu información <br />
+        para el envío, puedes adjuntarlos en ese <br /> 
+        mismo correo junto a tu captura de transferencia.
+      </h5>
+      <h4><b>Nombre, teléfono, dirección, ciudad y correo</b></h4>
+    </div>
+  </div>
+</div>
+      </div>
+    </aside>
+  </div>
+
+
+
+ <!-- AQUIIIIIIIIIII VAN LOS PRODUCTOOOS CON Y SIN STOCKKKKKKKKKKKKK
+  PIDAN HACERLO SI NO HAY STOCK SE SUGIEREN DIAS DE ESPERA DE PRODUCCIÓN-->
+
+<div class="h12">Productos</div>
+  <!-- CARRUSEL DE PRODUCTOS -->
+  <div class="carousel-container">
+    <button class="carousel-btn left">⬅</button>
+
+    <div class="carousel">
+     
+      <!-- Abejas -->
+      <div class="producto" data-id="p1" data-stock="5">
+  <div class="imagen-container">
+    <img src="img/abejaslindas.jpg" alt="Abejita Pequeña" />
+  <div class="descripcion">
+      <img src="img/abejas.png" alt="abejita pequeñas" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">1 Abejita</h2>
+  <p class="detalle">Una abejita es excelente para acompañar tus flores</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$5000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Estas abejitas son pequeñas <br /> 
+      y vienen con un palito al <br />
+       igual que las flores, <br />
+       para que la puedas acomodar<br /> 
+      donde quieras</p>
+      <img src="img/abejita.png" alt="abejita" />
+      <a href="https://es.lovepik.com/images/png-973132.html">Childrens Day Png vectors by Lovepik.com</a>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+      <!-- CORALINE -->
+      <div class="producto" data-id="p2" data-stock="10">
+  <div class="imagen-container">
+    <img src="img/coraline2.jpg" alt="Coraline Jones" />
+  <div class="descripcion">
+      <img src="img/Coraline.png" alt="Coraline Jones" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Coraline Jones</h2>
+  <p class="detalle">Esta hermosa muñeca incluye varios accesorios.</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$28000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Esta muñeca es articulada. <br/>
+Mide 17 cm de altura.<br/>
+Tejida con hilo de algodón <br/>
+Chaqueta desmontable <br/>
+Lleva su luciérnaga en el cabello. <br/>
+Incluye bolso y el calamar.<br/>
+Puedes solicitarla si la quieres con ojos de botón<br/>
+<br />
+<img src="img/boton.png" alt="botón" />
+.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+      
+      <!-- Producto 7 -->
+      <div class="producto" data-id="p3" data-stock="3">
+  <div class="imagen-container">
+    <img src="img/Zorro1.jpg" alt="Zorro Naranja" />
+  <div class="descripcion">
+      <img src="img/conejita.png" alt="Zorro" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Zorro</h2>
+  <p class="detalle">Los zorros son conocidos por su enorme astucia</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$12000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+<!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Lindo zorrito naranja, sentado, esperando que se lo regales a esa persona especial</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+ <!-- Abejas -->
+      <div class="producto" data-id="p4" data-stock="4">
+  <div class="imagen-container">
+    <img src="img/ositogumitoschile.png" alt="Oso Cariñoso" />
+  <div class="descripcion">
+      <img src="img/celestecariñosito.jpg" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Oso Cariñoso</h2>
+  <p class="detalle">Los ositos cariñositos son perfectos para cada personalidad</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$10000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Descripción más larga, materiales, medidas, etc.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/tulipan.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">3 Tulipanes</h2>
+  <p class="detalle">Hermosos tulipanes para decorar tu hogar con un toque de frescura</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$12000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Descripción más larga, materiales, medidas, etc.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+  <div class="producto" data-id="p29" data-stock="8">
+  <div class="imagen-container">
+    <img src="img/Tulabej.jpg" alt="Tulipan y abeja" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Tulipan y abeja" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Conjunto</h2>
+  <p class="detalle">Lleva 3 tulipanes (color a eleccioón) y una abejita</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$12000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Descripción más larga, materiales, medidas, etc.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/flores.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">3 Tulipanes</h2>
+  <p class="detalle">Hermosos tulipanes para decorar tu hogar con un toque de frescura</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$0000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Descripción más larga, materiales, medidas, etc.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/Harry.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Harry Potter</h2>
+  <p class="detalle">A donde vaya siempre irá con su querido Hedwig</p>
+  <p class="disponible">Disponible</p>
+  <p class="precio">$26000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Harry Potter está hecho con hilo de algodón, es articulado y viene con su mascota. 
+      Mide 15 cm de altura. 
+      Tejido a crochet, y bufanda distintiva de su casa Gryffindor, hecha a dos agujas. 
+    </p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/Sabrina.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Sabrina Spellman</h2>
+  <p class="detalle">Sabrina la bruja adolescente, encantadora</p>
+  <p class="stock">Sin stock</p>
+  <p class="precio">$21000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Descripción más larga, materiales, medidas, etc.</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/Kikijiji.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Kiki & Jiji</h2>
+  <p class="detalle">¡Kiki es una linda brujita que debe mudarse de ciudad!</p>
+  <p class="stock">Sin stock</p>
+  <p class="precio">$57000/p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Kiki ide 27 cm de altura, incluye a Jiji que mide 8 cm de altura. 
+      Este amigurumi está pensado como producto de colección.
+    </p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+  <div class="producto" data-id="p5" data-stock="0">
+  <div class="imagen-container">
+    <img src="img/unicorn.png" alt="Tulipan" />
+  <div class="descripcion">
+      <img src="img/girasol.png" alt="Oso Celeste" />
+      </div>
+      </div>
+  <h2 class="nombre-producto">Unicorn Doll</h2>
+  <p class="detalle">Candy y mint</p>
+  <p class="stock">Sin stock</p>
+  <p class="precio">$35000</p>
+  <button class="agregar-btn">Agregar al carrito</button>
+
+  <!-- Tarjeta detalle dentro del producto -->
+  <div class="tarjeta-detalle">
+    <h3>Detalles del producto</h3>
+    <p>Mide 24 cm con el cuerno y viene con mint su bello unicornio</p>
+    <button class="cerrar-tarjeta">Cerrar</button>
+  </div>
+</div>
+
+
+
+     
+</div>
+
+
+
+    <button class="carousel-btn right">➡</button>
+  </div>
+<div class="h12">Instagram Pictures</div>
+     <div class="carrusel">
+    <div class="carrusel-track">
+      <a href="https://ejemplo1.com" target="_blank"><img src="img/Coraline.png" alt="Imagen 1"></a>
+      <a href="https://ejemplo2.com" target="_blank"><img src="img/abejaslindas.jpg" alt="Imagen 2"></a>
+      <a href="https://ejemplo3.com" target="_blank"><img src="img/Kikijiji.png" alt="Imagen 3"></a>
+      <a href="https://ejemplo4.com" target="_blank"><img src="img/Harry.png" alt="Imagen 4"></a>
+      <a href="https://ejemplo5.com" target="_blank"><img src="img/patocuak.png" alt="Imagen 5"></a>
+      <a href="https://ejemplo6.com" target="_blank"><img src="img/Sabrina.png" alt="Imagen 6"></a>
+      <a href="https://ejemplo7.com" target="_blank"><img src="img/coraline2.jpg" alt="Imagen 7"></a>
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+  <script src="https://www.paypal.com/sdk/js?client-id=AckoowQMdBwjioGqRqWOOwE-FCOrbSv5Pj520qAIY6Ku3KXQfxyw5k23WqyPs45bXYarwmvi4er8a_C7&currency=USD"></script>
+  <script src="script.js"></script>
+</body>
+
+  <footer>
+    <p>&copy; 2025 Gumitoschile Tienda. Todos los derechos reservados.</p>
+   
+    </div>
+  </footer>
+
+ 
+
+</body>
+</html>

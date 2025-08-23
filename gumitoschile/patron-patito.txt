@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumitoschile Tienda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logos-container">
+      <div class="logo-header">
+        <img src="img/logo.png" alt="Logo Gumitoschile" class="logo-pequeño" />
+      </div>
+      <div class="logo-header">
+        <img src="img/tienda.png" alt="Logo Gumitoschile" class="logo-grande" />
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-banner">
+  <a href="index.html" class="nav-link">Inicio</a>
+  <a href="productos.html" class="nav-link">Productos</a>
+  <a href="blog.html" class="nav-link">Nuestro Blog</a>
+  <a href="contacto.html" class="nav-link">Contacto</a>
+</nav>
+
+<body>
+
+<div class="container">
+  <!-- Contenido principal -->
+  <div class="main-content">
+    <h1>Patrón Amigurumi: Abeja Pequeña</h1>
+    <p>Este patrón es <b>ideal para principiantes</b>. Vamos a tejer un conejito muy tierno, perfecto como <span class="highlight">regalo especial</span>.  
+    Puedes usar cualquier color, pero yo recomiendo tonos pastel para un resultado adorable.</p>
+
+    <div class="imagen-con-texto">
+      <div>
+        <img src="img/abejas.png" alt="Conejito terminado" />
+        <p class="pie-de-foto">Abejitas terminadas</p>
+      </div>
+      <div class="texto">
+        <p>Este conejito está tejido con <b>puntos bajos</b> en espiral.  
+        Usamos hilo color blanco y un ganchillo Nº 3.0.  
+        Perfecto para regalar a <span style="color:purple;">alguien especial</span>.</p>
+      </div>
+    </div>
+
+    <p><b>Materiales:</b></p>
+    <ul>
+      <li>Hilo 100% algodón color blanco</li>
+      <li>Ganchillo Nº 3.0</li>
+      <li>Relleno de fibra</li>
+      <li>Marcadores de puntos</li>
+    </ul>
+
+    <p>Comenzamos con la <span style="color:blue;">cabeza</span> tejiendo en espiral... <br>
+    (Aquí puedes poner todo el paso a paso, imágenes intercaladas y colores donde quieras).</p>
+
+    <div class="imagen-con-texto">
+      <div>
+        <img src="img/abejas.png" alt="Cabeza en proceso" />
+        <p class="pie-de-foto">Cabeza en proceso de tejido.</p>
+      </div>
+      <div class="texto">
+        <p>Cuando termines, no olvides <b>coser bien las orejas</b> y bordar la carita para darle personalidad.  
+        ¡Listo! Ya tienes tu conejito.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra lateral -->
+  <aside class="sidebar">
+    <h3>Otros patrones</h3>
+    <ul>
+      <li><a href="patron-osito.html">Conejita con vestido</a></li>
+      <li><a href="patron-llavero.html">Palta amigurumi</a></li>
+      <li><a href="patron-gato.html">Oso cariñoso</a></li>
+    </ul>
+    <p><b>Consejo:</b> Guarda siempre tus sobrantes de hilo, pueden servir para detalles pequeños.</p>
+  </aside>
+</div>
+
+</body>
+
+
+
+
+
+
+
+

@@ -1,0 +1,1150 @@
+/* ======================= */
+/*      ESTILOS GLOBALES   */
+/* ======================= */
+
+
+@font-face {
+  font-family: 'Delius';
+  src: url('fuentes/Delius-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #180606;
+}
+
+main {
+  padding-bottom: 80px;
+}
+
+/* ======================= */
+/*         HEADER          */
+/* ======================= */
+.logos-container {
+  max-width: 100%;
+  background-color: #ebc10a;
+  height: 90px; /* reduce altura para hacerlo más angosto */
+  display: flex;           /* 🔹 Esto activa flexbox */
+  justify-content: center; /* Centra horizontal */
+  align-items: center;     /* Centra vertical */
+}
+
+.logo-grande {
+  width: 400px; /* reducido para que no sea tan ancho */
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0px;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 600px) {
+  .logos-container {
+    justify-content: center;
+    gap: 10px;
+    height: auto; /* permitir que crezca si es necesario */
+    padding: 10px 10px; /* más espacio para que no se vea apretado */
+    flex-wrap: wrap;
+  }
+
+  .logo-grande {
+    width: 140px;
+  }
+}
+
+
+/* ======================= */
+/*     CONTENIDO GENERAL   */
+/* ======================= */
+
+.contenedor-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color:#ecda8a;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+
+.contenido {
+  flex: 1;
+  padding: 10px;
+}
+
+/* ======================= */
+/*       CARRITO           */
+/* ======================= */
+
+#carrito {
+  flex: 1;
+  min-width: 280px;
+  overflow-y: auto;
+  background-color: rgba(245, 240, 171, 0.88);
+  padding: 20px;
+
+  
+  
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#carrito ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+#carrito li {
+  color: #240202;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#carrito button {
+  background-color: #da7837;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+ 
+}
+
+
+#carrito button:hover {
+  background-color: #ee9816;
+}
+
+
+
+/* ======================= */
+/*        BIENVENIDA       */
+/* ======================= */
+
+.bienvenida-container {
+  flex: 3;
+  justify-content: space-between; /* izquierda: bienvenida, derecha: publi */
+  align-items: center;
+  gap: 20px;
+  font-family: 'Delius', cursive;
+  font-size: 30px;
+  
+}
+
+/* Bloque de bienvenida con imagen + texto */
+.bienvenida {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+.logo-bienvenida {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  width: 467px;
+  height: auto;
+}
+
+.logo-bienvenida img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Destellos que aparecen y desaparecen */
+.logo-bienvenida::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(rgb(251, 255, 23) 2px, transparent 2px);
+  background-size: 40px 40px;   /* más espaciamiento entre puntitos */
+  opacity: 0.5;
+  pointer-events: none;
+  animation: sparkle 3s infinite alternate;
+}
+
+@keyframes sparkle {
+  0% { opacity: 0.1; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.1; }
+}
+.bienvenida-texto {
+  text-align: left;
+  flex: 1.5;
+  font-size: 20px;
+  color: #000000;
+  text-align: center;
+}
+
+
+/* Publicidad a la derecha */
+.bienvenida-publicidad {
+  flex: 1;
+  position: relative;
+  width: 400px;  
+  height: 400px;
+  overflow: hidden;
+  display: block;
+}
+
+.bienvenida-publicidad img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  opacity: 0;              /* invisible por defecto */
+  transition: opacity 0.4s ease-in-out; /* transición suave */
+}
+
+.bienvenida-publicidad img.active {
+  opacity: 1;               /* visible cuando está activo */
+  z-index: 1;               /* opcional, para que quede encima */
+}
+
+
+
+
+/* ======================= */
+/*        PRODUCTOS        */
+/* ======================= */
+
+
+
+
+
+
+/* Párrafo de stock */
+.producto p.stock {
+  font-size: 0.8rem;
+  color: rgb(119, 11, 11);
+  font-weight: bold;
+}
+
+.producto p.disponible {
+  font-size: 0.8rem;
+  color: rgb(35, 172, 17);
+  font-weight: bold;
+}
+
+/* Párrafo de precio */
+.producto p.precio {
+  font-size: 1.2rem;      /* más grande que los demás */
+  font-weight: bold;
+  color: #231e2b;
+  margin-top: 6px;
+}
+
+
+.producto button {
+  background-color: #ffffff;
+  color: #131f13;
+  border: none;
+  padding: 11px;          /* aumentado */
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;      /* aumentado */
+  transition: background-color 0.3s ease;
+  margin-top: 8px;
+  font-family: 'delius';
+  font-weight: bold;
+  
+}
+
+.producto button:hover {
+  background-color: #b4b0b2;
+}
+
+
+/* ======================= */
+/*         CARRUSEL        */
+/* ======================= */
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  max-width: 100%;
+  overflow: visible;
+  margin-bottom: 0px;
+  background-color: #ecda8a;
+}
+
+.carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 10px;
+   padding-top: 10px; /* espacio arriba */
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-btn {
+  background: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.carousel-btn.left {
+  position: absolute;
+  left: 10px;
+}
+
+.carousel-btn.right {
+  position: absolute;
+  right: 10px;
+}
+
+.carousel-btn:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+/* ======================= */
+/*        RESPONSIVE       */
+/* ======================= */
+
+@media (max-width: 600px) {
+  .productos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Contenedor de la imagen principal */
+.imagen-container {
+  width: 100%;
+  height: 300px; /* altura fija */
+  overflow: hidden;
+  position: relative; /* para que la descripción quede sobre la imagen */
+}
+
+/* Imagen principal */
+.imagen-container > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* mantiene proporciones y recorta si es necesario */
+  display: block;
+  transition: opacity 2s ease;
+}
+
+/* Contenedor de la descripción */
+.imagen-container .descripcion {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; /* igual que la imagen principal */
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centra la imagen de descripción */
+  opacity: 0;
+  transition: opacity 2s ease;
+  background-color: rgba(181, 194, 129, 0.3); /* opcional, un poco de fondo */
+}
+
+/* Imagen dentro de la descripción */
+.imagen-container .descripcion img {
+  width: 100%; /* tamaño fijo o relativo que quieras */
+  height: 100%; /* mantiene proporción */
+   object-fit: cover; /* corta lo que sobresalga, mantiene proporción */
+  display: block;
+  overflow: hidden; /* recorta cualquier parte que sobresalga */
+}
+
+.producto .detalle {
+  font-size: 14px;       /* tamaño de letra */
+  color: #555;           /* color del texto */
+  margin-top: 5px;       /* espacio superior */
+  line-height: 1.4;      /* altura de línea */
+  
+}
+
+
+
+
+/* ==========================
+   Banner Carrusel
+========================== */
+.banner-carousel {
+  position: relative;
+  width: 100%;
+  height: 370px;
+  overflow: hidden;
+  margin: 0px 0px;
+}
+
+.banner-carousel .slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+}
+
+.banner-carousel .slide.active {
+  opacity: 1;
+}
+
+.banner-carousel .text {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 20px;
+  text-align: right;
+  font-size: 22px;
+  font-family: 'Delius';
+
+}
+
+.banner-carousel .nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 18px;
+  z-index: 10;
+}
+
+.banner-carousel .nav.prev {
+  left: 10px;
+}
+
+.banner-carousel .nav.next {
+  right: 10px;
+}
+
+.banner-carousel .dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.banner-carousel .dot {
+  width: 10px;
+  height: 10px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.6;
+  cursor: pointer;
+  border: none;
+}
+
+.banner-carousel .dot.active {
+  opacity: 1;
+  background: #ff4081;
+}
+
+
+
+
+
+footer {
+  width: 100%;
+  background-color: #000000;
+  color: #eee;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+
+  display: absolute;
+  flex-direction: column; /* apila verticalmente */
+  align-items: center;    /* centra horizontalmente */
+  gap: 10px;              /* espacio entre párrafo y caja instagram */
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+.instagram-box a {
+  color: #f181ac;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* espacio entre imagen y texto */
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.instagram-box a:hover {
+  text-decoration: underline;
+}
+
+.instagram-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.btn-naranja {
+  color: white;
+  padding: 12px 0;
+  width: 310px;          /* ancho igual al botón PayPal típico */
+  height: 45px;          /* altura igual */
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: block;
+  margin: 10px auto;
+  transition: background-color 0.3s ease;
+  
+}
+
+
+
+
+
+
+/* Cambiar color de los párrafos <p> */
+.modal-transferencia p {
+  color: #555555; /* gris oscuro */
+  font-size: 16px;
+}
+
+/* Cambiar color y estilo del texto dentro de h5 */
+.modal-transferencia h5 {
+  color: #f11149; /* morado rosado */
+  font-style: 'Delius';
+  margin-top: 15px;
+}
+
+/* Cambiar estilo del h4 (ojo, "bold" no es etiqueta válida, usar <strong>) */
+.modal-transferencia h4 {
+  color: #000000; /* rosa intenso */
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.producto {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+  z-index: 3;
+}
+.qty-badge {
+  background: #ff4757;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 0.85rem;
+  margin-left: 8px;
+  display: inline-block;
+}
+
+.item-controls { display: inline-flex; gap:8px; align-items:center; margin-left:10px; }
+.item-controls button { padding:4px 8px; border-radius:6px; cursor:pointer; }
+.item-subtotal { font-weight:600; margin-left:8px; }
+.agregado { transform: scale(0.95); transition: transform 0.15s; }
+
+#total {
+  display: block;
+  margin: 0 auto 15px auto; /* arriba 0, laterales auto, abajo 15px */
+  text-align: center;
+}
+.nav-banner {
+  background-color: #000000; /* color oscuro */
+  display: flex;
+  justify-content: center; /* centrar los enlaces */
+  padding: 12px 0;
+  gap: 20px; /* espacio entre enlaces */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* sombra sutil */
+  font-family: 'Delius';
+  font-size: 20px;
+}
+
+.nav-link {
+  color: #ebc10a;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #555;
+}
+
+.h12 {
+  font-family: 'Delius';
+  font-size: 27px;
+  
+  color: #ebc10a;
+  background-color: #000000;
+  padding: 15px;
+  text-align: left;
+}
+
+.modal-transferencia {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.5s ease;
+  padding: 0 15px; /* Padding horizontal, vertical lo pondremos dinámico */
+  background-color:rgb(255, 255, 255)f;
+  border-radius: 8px;
+}
+
+/* Cuando está activo (visible) */
+.modal-transferencia.active {
+  max-height: 500px; /* un valor suficientemente alto para el contenido */
+  padding: 15px;
+}
+
+.modal-content {
+  padding: 20px;
+  font-family: 'Delius', cursive;
+  text-align: center;
+  background-color: #ffffff;
+}
+/* =======================================
+======================================
+REDES SOCIALES; PAGINA DE CONTACTO 
+====================================
+=============================== */
+ .redes-sociales {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    gap: 25px; /* Espacio entre botones */
+    margin: 20px 0;
+  }
+
+  .redes-sociales a {
+    display: inline-block;
+    padding: 10px 20px; /* Más grande */
+    font-size: 18px; /* Texto más grande */
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: opacity 0.3s ease;
+  }
+
+  .btn-whatsapp {
+    background-color: #25d366;
+  }
+
+  .btn-instagram {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  }
+
+  .btn-facebook {
+    background-color: #3b5998;
+  }
+
+  .redes-sociales a:hover {
+    opacity: 0.8;
+  }
+
+  /* =========================================
+  PARRAFO DE CONTACTO 
+  ========================================*/
+
+   .invitacion-contacto {
+    text-align: center;
+    font-size: 25px;
+    color: #333;
+    margin-bottom: 15px;
+    font-family: 'Delius';
+  }
+  .invitacion-contacto strong {
+    color: #f11149; /* Un color que resalte */
+  }
+
+  /*BLOG SECTION 
+  ===================================*/
+
+  .blog-section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 15px;
+}
+
+.blog-section h2 {
+  text-align: center;
+  color: #f11149;
+  margin-bottom: 30px;
+}
+
+.blog-card {
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.blog-card img {
+  width: 100%;
+  max-width: 300px;
+  object-fit: cover;
+}
+
+.blog-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.blog-content h3 {
+  margin: 0;
+  color: #333;
+}
+
+.blog-content p {
+  color: #555;
+  margin: 10px 0 20px;
+}
+
+.blog-link {
+  display: inline-block;
+  color: #f11149;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.blog-link:hover {
+  color: #c90c38;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  /* Columna principal */
+  .main-content {
+    flex: 2;
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  /* Columna lateral */
+  .sidebar {
+    flex: 1;
+    min-width: 250px;
+    background: #fff8e7;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  h1 {
+    color: #a01d48;
+  }
+
+
+
+  .highlight {
+    color: #c45d7f;
+    font-weight: bold;
+  }
+
+   body {
+    font-family: 'delius';
+    margin: 0;
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    margin: 10px;
+    padding: 20px;
+    gap: 20px;
+  }
+
+/* Columna principal */
+.main-content {
+  display: flex;
+  flex-direction: column; /* Elementos internos uno debajo del otro */
+  max-width: 100%;
+  flex: 5;
+  min-width: 280px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+  /* Columna lateral */
+  .sidebar {
+    flex: 2;
+    min-width: 250px;
+    background: #fff8e7;
+    padding: 10px;
+    
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+
+
+
+  .highlight {
+    color: #c45d7f;
+    font-weight: bold;
+  }
+
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.sidebar-list li {
+  margin-bottom: 10px;
+}
+
+.sidebar-list a {
+  text-decoration: none;
+  color: #5a5a5a;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.sidebar-list a:hover {
+  color: #a67c00; /* color dorado para hover */
+}
+
+.sidebar-images {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  align-items: center;
+}
+
+.sidebar-img-link {
+  display: block;
+  text-align: center;
+  
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #444;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.sidebar-img-link img {
+  width: 100%;
+  display: block;
+}
+
+.sidebar-img-link:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(166,124,0,0.4);
+  color: #a67c00;
+}
+
+.sidebar-img-link span {
+  display: block;
+  padding: 8px 0;
+}
+
+/* PARRRRRRRRAFOS DE MI BLOG UBICACION DE IMAGENES*/
+
+/* Estilos generales para todos los párrafos */
+.bloque-con-imagen {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  text-align: justify;
+  padding: 30px;
+  gap: 10px;
+  padding-top: 0px;
+  Padding-bottom: 0px;
+}
+
+.imagen-bloque {
+  width: 300px;
+  height: auto;
+  
+  
+}
+
+.bloque-solo-texto {
+  text-align: justify;
+  padding: 30px;
+  padding-top: 0px;
+  Padding-bottom: 0px;
+}
+
+
+
+.tarjeta-detalle h3 {
+  margin-top: 0;
+}
+
+
+.producto h2 {
+  cursor: pointer;       /* Muestra que se puede clicar */
+  z-index: 10;           /* Asegura que quede por encima de imágenes */
+}
+
+/* Contenedor de productos */
+.productos-container {
+  overflow: visible; /* Permite que las tarjetas se muevan sin quedar cortadas */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+  gap: 10px;
+  position: block;
+}
+
+/* Producto individual */
+.producto {
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 0px;
+  padding: 5px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative; /* Muy importante para que la tarjeta se posicione dentro */
+  
+}
+
+.producto img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+  display: block;
+  margin: 0;
+  object-fit: cover;
+}
+
+/* Nombre del producto */
+.producto h2 {
+  font-size: 1.3em;
+  margin: 5px 0;
+  font-family: 'Delius';
+  font-weight: bold;
+  color: #270404;
+  cursor: pointer;
+  
+  
+}
+
+.tarjeta-detalle {
+  display: none; /* Oculta por defecto */
+  position: absolute;
+  top: 10px; 
+  left: 10px;
+  width: 220px;
+  height: 440px;
+  background-color: rgba(247, 240, 240, 0.88);
+  padding: 10px;
+  font-family: 'Delius';
+
+  
+  
+}
+
+
+.tarjeta-detalle img {
+  display: block;
+  margin: 0 auto;
+  height: 80px;
+  width: auto;
+  border: transparent;
+  background-color: transparent;
+
+    
+    
+}
+
+@media (max-width: 600px) {
+  .tarjeta-detalle,
+  .tarjeta-detalle-centro {
+    width: 90%;     /* Más pequeño para pantallas chicas */
+    height: auto;   /* Ajusta la altura al contenido */
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+#carrito {
+  position: fixed;
+  top: 0;
+  right: -400px; /* escondido fuera de pantalla */
+  width: 320px;
+  height: 100%;
+ 
+  
+  box-shadow: -2px 0 8px rgba(0,0,0,0.3);
+  padding: 20px;
+  transition: right 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+#carrito.show {
+  right: 0; /* se desliza dentro de pantalla */
+}
+
+.cart-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.agregar-btn:disabled {
+  background-color: #ccc;      /* Gris */
+  color: #666;                 /* Texto apagado */
+  cursor: not-allowed;         /* Cursor bloqueado */
+  opacity: 0.7;                /* Transparencia ligera */
+}
+
+  
+.carrusel {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background: #ecda8a;
+     
+     
+    }
+
+    .carrusel-track {
+      display: flex;
+      gap: 15px; /* separa las fotos */
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .carrusel a {
+      min-width: 20%; /* 5 imágenes visibles (100/5=20%) */
+      text-decoration: none;
+    }
+
+    .carrusel img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 0;
+      object-fit: cover;
+    }
+
+    .carrusel button {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      border: none;
+      color: #fff;
+      font-size: 2rem;
+      cursor: pointer;
+      padding: 8px 12px;
+     
+      z-index: 2;
+    }
+
+    .carrusel button:hover {
+      background: rgba(0,0,0,0.8);
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    /* 🔎 Estilos de la barra */
+.busqueda {
+  position: relative;
+  display: inline-block;
+ 
+}
+
+.busqueda input {
+  width: 0;
+  opacity: 0;
+  padding: 8px;
+ 
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: absolute;
+  right: 25px;
+  top: 4px;
+  background-color: #ecda8a;
+  font-family: 'Delius';
+  font-size: 15px;
+}
+
+.busqueda.activa input {
+  width: 180px;
+  opacity: 1;
+}
+
+#icono-busqueda {
+  cursor: pointer;
+  font-size: 20px;
+  color: #97979c;
+  transition: color 0.3s;
+  margin-top: 17px;
+}
+
+
+
